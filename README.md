@@ -1,5 +1,8 @@
 # Inspector
 
+> [!NOTE]
+> This project is archived: it is no longer maintained and stays here for reference.
+
 This project analyzes a git repository and reports on the modifications that have been made to it by each of the users.
 
 ## Disclaimer
